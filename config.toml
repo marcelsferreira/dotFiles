@@ -1,0 +1,13 @@
+theme = "onedark"
+
+[editor]
+line-number = "relative"
+mouse = true
+true-color = true
+auto-format = true
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
